@@ -1,0 +1,16 @@
+{
+  "name": "免费编程资源大全 (docsify)",
+  "install": "npm config set prefix \"$HOME/.npm-global\" && npm install -g docsify-cli --ignore-scripts",
+  "terminals": [
+    {
+      "name": "docsify",
+      "command": "export PATH=\"$HOME/.npm-global/bin:$PATH\" && docsify serve . --port 3000"
+    }
+  ],
+  "ports": [
+    {
+      "name": "docsify",
+      "port": 3000
+    }
+  ]
+}
